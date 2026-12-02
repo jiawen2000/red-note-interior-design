@@ -20,7 +20,7 @@
 (function () {
   'use strict';
 
-  const SRC = 'data/i18n-en.json?v=88';
+  const SRC = 'data/i18n-en.json?v=93';
 
   /* 英文版的圖表另外準備一份 JSON（圖表的標籤、圖例、註解都在資料檔裡，
      不是寫在 HTML，所以沒辦法用 data-i18n 處理）。 */
